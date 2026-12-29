@@ -156,7 +156,7 @@ After training:
 7. **MCMC posteriors** — full credible intervals, not point estimates
 8. **Calibrated confidence** — temperature scaling, reliability table, not raw softmax
 9. **Multi-planet search** — iterative mask + re-search
-10. **Independent validation** — accuracy from real catalogs not training distribution
+10. **Independent validation** — accuracy from real catalogs not training distribution.
 
 ---
 
